@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" role="img" aria-label="Neofetch-style profile card for Josh Rickard.">
+<title>Neofetch-style profile card for Josh Rickard.</title>
+<style>
+text { font-family: 'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 14px; white-space: pre; }
+.flicker { animation: flicker 5s infinite; }
+@keyframes flicker { 0%,92%,96%,100% { opacity: 1; } 94% { opacity: .35; } 95% { opacity: .9; } }
+.xray { animation: xray 4s ease-in-out infinite alternate; }
+@keyframes xray { to { transform: translateY(122px); } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+}</style>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="2.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<rect width="860" height="320" rx="12" fill="#101312"/>
+<rect width="860" height="320" rx="12" fill="url(#grid)"/>
+<g class="flicker"><text x="36" y="122" fill="#ff2bd6" filter="url(#glow)">\\                        ,---.</text><text x="36" y="144" fill="#ff2bd6" filter="url(#glow)"> \\   \   \   \   \   \   /     \</text><text x="36" y="166" fill="#ff2bd6" filter="url(#glow)">  &gt;===+===+===+===+===+==(   @   &gt;</text><text x="36" y="188" fill="#ff2bd6" filter="url(#glow)"> //   /   /   /   /   /   \     /</text><text x="36" y="210" fill="#ff2bd6" filter="url(#glow)">//                        `---'</text></g><clipPath id="art"><rect x="28" y="104" width="320" height="120"/></clipPath><g clip-path="url(#art)"><rect class="xray" x="28" y="98" width="320" height="3" fill="#83c7db" fill-opacity="0.7" filter="url(#glow)"/></g><text x="372" y="50"><tspan fill="#ff2bd6" font-weight="700">josh</tspan><tspan fill="#f3f5f1">@letsautomate.it</tspan></text><text x="372" y="72" fill="#414943">──────────────────────────</text><text x="372" y="94"><tspan fill="#83c7db">work</tspan><tspan fill="#b9c0ba">: </tspan><tspan fill="#f3f5f1">Security research · software engineering</tspan></text><text x="372" y="116"><tspan fill="#83c7db">focus</tspan><tspan fill="#b9c0ba">: </tspan><tspan fill="#f3f5f1">detection · applied AI · automation</tspan></text><text x="372" y="138"><tspan fill="#83c7db">langs</tspan><tspan fill="#b9c0ba">: </tspan><tspan fill="#f3f5f1">Go, Python, PowerShell</tspan></text><text x="372" y="160"><tspan fill="#83c7db">maintainer</tspan><tspan fill="#b9c0ba">: </tspan><tspan fill="#f3f5f1">Atomic Red Team</tspan></text><text x="372" y="182"><tspan fill="#83c7db">oss stars</tspan><tspan fill="#b9c0ba">: </tspan><tspan fill="#f3f5f1">13,826</tspan></text><text x="372" y="204"><tspan fill="#83c7db">contribs/1y</tspan><tspan fill="#b9c0ba">: </tspan><tspan fill="#f3f5f1">1913</tspan></text><text x="372" y="226"><tspan fill="#83c7db">uptime</tspan><tspan fill="#b9c0ba">: </tspan><tspan fill="#f3f5f1">14+ years in security</tspan></text><text x="372" y="248"><tspan fill="#83c7db">latest</tspan><tspan fill="#b9c0ba">: </tspan><tspan fill="#f3f5f1">From APIs to Intents: The End of Procedur…</tspan></text><rect x="372" y="266" width="26" height="14" rx="2" fill="#1b201d"/><rect x="402" y="266" width="26" height="14" rx="2" fill="#414943"/><rect x="432" y="266" width="26" height="14" rx="2" fill="#b9c0ba"/><rect x="462" y="266" width="26" height="14" rx="2" fill="#f3f5f1"/><rect x="492" y="266" width="26" height="14" rx="2" fill="#83c7db"/><rect x="522" y="266" width="26" height="14" rx="2" fill="#78d69e"/><rect x="552" y="266" width="26" height="14" rx="2" fill="#efcc70"/><rect x="582" y="266" width="26" height="14" rx="2" fill="#ff2bd6"/>
+<rect x="0.5" y="0.5" width="859" height="319" rx="12" fill="none" stroke="#414943"/>
+</svg>
