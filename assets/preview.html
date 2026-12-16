@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Profile asset preview</title>
+<style>body{margin:0;font-family:-apple-system,sans-serif}.col{display:flex}.pane{flex:1;padding:24px}.dark{background:#0d1117;color:#e6edf3}.light{background:#fff;color:#1f2328}img{max-width:100%;display:block;margin:0 0 20px}h3{margin:0 0 8px;font-weight:500}</style></head><body>
+<div class="col"><div class="pane dark" id="d"></div><div class="pane light" id="l"></div></div>
+<script>for(const id of['d','l'])for(const n of['banner','terminal','contrib-scan','evidence','neofetch'])document.getElementById(id).insertAdjacentHTML('beforeend',`<h3>${n} (${id=='d'?'GitHub dark':'GitHub light'})</h3><img src="./${n}.svg">`)</script></body></html>
